@@ -1,0 +1,31 @@
+.internship-list {
+    list-style: none;
+    padding: 0;
+}
+
+.internship-list-item {
+    background-color: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.internship-list-item:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transform: translateY(-2px);
+}
+
+.internship-list-item a {
+    display: block;
+    padding: 1.5rem;
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+}
+
+.internship-list-item a span {
+    float: right;
+    color: #666;
+    font-weight: normal;
+}

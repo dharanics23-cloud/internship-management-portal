@@ -1,0 +1,64 @@
+.admin-dashboard {
+  /* The padding is already handled by the .content-area in the layout */
+}
+
+.admin-dashboard-header {
+  margin-bottom: 2.5rem;
+}
+
+.admin-dashboard-header h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #2c3e50;
+  margin: 0;
+}
+
+.student-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.student-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+  overflow: hidden;
+}
+
+.student-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* The Link component is now the direct child of the card */
+.student-card > a {
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem;
+  height: 100%;
+}
+
+.student-info h4 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.25rem;
+  color: #34495e;
+  font-weight: 600;
+}
+
+.student-info p {
+  margin: 0;
+  color: #7f8c8d;
+  font-size: 0.95rem;
+  word-break: break-all; /* Prevents long emails from overflowing */
+}
+
+.student-stats {
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid #ecf0f1;
+  color: #3498db;
+  font-weight: 500;
+  text-align: left;
+}
